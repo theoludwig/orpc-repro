@@ -1,0 +1,23 @@
+{
+  "name": "@repo/api",
+  "version": "0.0.0-develop",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/routes/router.ts"
+  },
+  "scripts": {
+    "start": "node ./src/server.ts",
+    "dev": "node --watch --watch-preserve-output ./src/server.ts"
+  },
+  "dependencies": {
+    "@orpc/openapi": "1.12.3",
+    "@orpc/server": "1.12.3",
+    "@orpc/zod": "1.12.3",
+    "zod": "4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "25.0.2",
+    "typescript": "5.9.3"
+  }
+}
